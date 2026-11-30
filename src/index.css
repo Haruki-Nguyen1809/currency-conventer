@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap");
+
+:root {
+    --bg: #d9e6e1;
+    --panel: #f6faf8;
+    --ink: #12303a;
+    --ink-soft: #4d6670;
+    --line: #12303a;
+    --safe: #1f7a5a;
+    --danger: #b23a48;
+    --swap: #f4c95d;
+    --focus: #e0a21b;
+    --radius: 6px;
+    --font: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px 16px;
+    box-sizing: border-box;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#root {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
